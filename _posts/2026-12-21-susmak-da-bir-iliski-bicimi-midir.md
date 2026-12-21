@@ -2,7 +2,7 @@
 layout: post
 title: "Susmak da Bir İlişki Biçimi midir?"
 author: birc
-image: assets/images/Susmak.JPG
+image: assets/images/Susmak_1.JPG
 categories: [Gündelik]
 ---
 
