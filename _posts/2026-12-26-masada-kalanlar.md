@@ -2,7 +2,7 @@
 layout: post
 title: "Masada Kalanlar"
 author: birc
-image: assets/images/odada_kalanlar.JPG
+image: assets/images/Masada_kalanlar.jpg
 categories: [Hikaye Öncülü]
 ---
 
